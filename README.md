@@ -1,4 +1,4 @@
-# All Agents Skills
+# 🔒 SkillVault
 
 A curated collection of **260+ agent skills** — reusable prompt templates, workflows, and tool integrations for AI coding agents. Each skill is a self-contained directory with a `SKILL.md` that extends an agent's capabilities with specialized knowledge, workflows, or tool integrations.
 
