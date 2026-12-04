@@ -256,6 +256,7 @@ A curated collection of **260+ agent skills** — reusable prompt templates, wor
 
 | Skill | Description |
 |-------|-------------|
+| [bean-short](https://github.com/KJ-AIML/bean-short) | Render a vertical bean-head cartoon from a story, with English narration, timed captions, and sound effects |
 | [short-video-script](skills/short-video-script/) | Short video script writing |
 | [video-outline-planner](skills/video-outline-planner/) | Bilibili video outline planning |
 | [video-compare-tool](skills/video-compare-tool/) | Video compression quality comparison (PSNR, SSIM) |
